@@ -1,0 +1,16 @@
+
+#After class project
+import sqlite3
+
+database = 'database.sqlite3'
+
+import pandas as pd
+tables = pd.read.sql("""SELECT * FORM sqlite_master
+                     WHERE type='table';""",conn)
+tables
+
+
+
+
+
+ 
