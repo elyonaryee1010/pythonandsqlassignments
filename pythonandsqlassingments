@@ -10,6 +10,33 @@ tables = pd.read.sql("""SELECT * FORM sqlite_master
 tables
 
 
+import sqlite3
+import pandas as pd
+
+tables = pd.read_sql("""
+CREATE TABLE Tables (
+                     Tables_id INT PRIMARY KEY,
+                     NAME VARCHAR(20),
+                     COMPANY VARCHAR(20),
+                     PRICE DECIMAL(10,2)
+                     );
+
+                     INSERT Tables INTO VALUES
+                     ('1', Table1', 'Table1 INC', 10.2),
+                     ('2', able2', Table2 INC', 9.2),
+                     ('3', ble3', Table3 INC', 8.2);
+
+                     SELECT * FROM Tables_id WHERE NAME LIKE 'T%';
+                     SELECT * FROM TABLES_ID WHERE NAME LIKE 'a%';
+                     SELECT * FROM TABLES_ID WHERE NAME LIKE 'b%';
+
+                     SELECT * FROM MIN(PRICE);
+                     SELECT * FROM MAX(PRICE);
+
+
+                     """)
+tables
+
 
 
 
