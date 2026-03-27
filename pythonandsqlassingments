@@ -54,10 +54,10 @@ student pd.read_sql("""
                     ('2', 'B', '17/01/2001'),
                      ('3', 'C', '17/01/2002 '),
 
-                     Select * from Distinct(grade) where date = '17/01/2022';
+                     Select Distinct(grade) where date = '17/01/2022';
                      Select * from student_id 
                     order by grade(student_id);
-                    select * from avg(grade) where date = '17/01/2002';
+                    select avg(student_id) where grade = 'A';
                     
 
                     
