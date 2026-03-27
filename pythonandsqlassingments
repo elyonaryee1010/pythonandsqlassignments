@@ -38,6 +38,37 @@ CREATE TABLE Tables (
 tables
 
 
+#Submit the query
+import sqlite3
+import pandas as pd
+
+student pd.read_sql("""
+                     CREATE TABLE IF NOT EXISTS Students(
+                        Students_id INT PRIMARY KEY,
+                        GRADE VARCHAR(20),
+                        DATE VARCHAR(20)
+                     );
+
+                     insert students_id into values
+                     ('1', 'A', '17/01/2001'),
+                    ('2', 'B', '17/01/2001'),
+                     ('3', 'C', '17/01/2002 '),
+
+                     Select * from Distinct(grade) where date = '17/01/2022';
+                     Select * from student_id 
+                    order by grade(student_id);
+                    select * from avg(grade) where date = '17/01/2002';
+                    
+
+                    
+
+
+
+                     """, conn)
+student
+
+
+
 
 
  
