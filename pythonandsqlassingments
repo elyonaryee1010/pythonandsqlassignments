@@ -71,4 +71,33 @@ student
 
 
 
+
+#-After class project
+import numpy as np
+import pandas as pd
+import sqlite3
+
+tables = pd.read_sql("""SELECT * FROM sqlite_master WHERE ID='TABLE'""", conn)
+tables
+
+joined_left = pd.read_sql("""Select * from club left join SEASON on player.playerId == season.man_of_the_match""", conn)
+joined_left
+
+joined_cross = pd.read_sql("""Select * from cross join SEASON""", conn)
+joined_cross
+
+
+
+
+
+
+
+
+
+
+             
+             
+
+
+
  
