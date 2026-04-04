@@ -89,6 +89,44 @@ joined_cross
 
 
 
+#Query with Subque
+from google.colab import files
+uploaded = files.upload()
+
+import pandas as pd
+import sqlite3
+
+database = 'database (1).sqlite'
+conn = sqlite3.adapt
+
+tables = pd.read_sql("""Select name from sqlite_master where type='table';""", conn)
+print(tables)
+
+matches_id = pd.read_sql("""SELECT MATCH_ID, TEAM AS MATCH_WINNER FORM MATCH INNER JOIN TEAM ON MATCH.MATCH_WINNER == TEAM.TEAM_ID;""", conn)
+matches
+
+matches = pd.read_sql("""Select season, man_of_the_series from season where man_of_the_series in (select player_id from player were couontry_name = 1);""", conn)
+
+
+
+
+
+
+
+
+
+
+
+
+
+             
+             
+
+
+
+
+
+
 
 
 
