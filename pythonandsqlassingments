@@ -107,6 +107,27 @@ matches
 
 matches = pd.read_sql("""Select season, man_of_the_series from season where man_of_the_series in (select player_id from player were couontry_name = 1);""", conn)
 
+#Welcome to Data Science - Assignment 1
+import numpy as np
+ arr = np.array[(1,2,3,4,5)]
+
+print(arr)
+print(type(arr))
+
+import numpy as np
+arr = np.array[(1,2,3,4,5)]
+
+print([0])
+
+import numpy as np
+arr = np.array[1,2,3,4,5)]
+
+print(arr[1:5])
+
+import numpy as np
+arr = np.array(1,2,3,4,5)]
+
+print(arr.dtype)
 
 
 
@@ -119,7 +140,7 @@ matches = pd.read_sql("""Select season, man_of_the_series from season where man_
 
 
 
-             
+
              
 
 
