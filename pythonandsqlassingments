@@ -134,6 +134,17 @@ print(arr.dtype)
 
 
 
+#Pandas after class project
+import pandas as pd
+import numpy as np
+
+group_data = '{country': ['USA', 'Germany', 'France', 'China','United Kingdom']}
+                      'location': ['North America', 'Europe', 'Europe', 'Asia']
+df = pd.df(exam_data)
+print("Summary of all the information of the countries)
+print(df.info())
+             
+             
 
 
 
